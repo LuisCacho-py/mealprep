@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900" role="img" aria-labelledby="title desc">
+  <title id="title">Mockup de la landing de Deficcitto</title>
+  <desc id="desc">Wireframe de la página pública con navegación, propuesta de valor, vista previa nutricional y secciones informativas.</desc>
+  <rect width="1440" height="900" fill="#f5f7f2"/>
+  <rect x="0" y="0" width="1440" height="88" fill="#fff"/>
+  <circle cx="87" cy="44" r="20" fill="#e1f1e5"/>
+  <path d="M78 48c0-12 8-20 19-20-1 12-7 20-19 20Zm2 0c6-7 11-11 18-14" fill="none" stroke="#23734c" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="119" y="52" font-family="Arial,sans-serif" font-size="25" font-weight="700" fill="#173c2c">Deficcitto</text>
+  <text x="718" y="51" font-family="Arial,sans-serif" font-size="15" fill="#586b60">Características</text>
+  <text x="865" y="51" font-family="Arial,sans-serif" font-size="15" fill="#586b60">Cómo funciona</text>
+  <text x="1016" y="51" font-family="Arial,sans-serif" font-size="15" fill="#586b60">Testimonios</text>
+  <rect x="1160" y="22" width="112" height="44" rx="12" fill="#fff" stroke="#d8e3da"/>
+  <text x="1187" y="50" font-family="Arial,sans-serif" font-size="14" font-weight="600" fill="#244b38">Iniciar sesión</text>
+  <rect x="1283" y="22" width="125" height="44" rx="12" fill="#27784d"/>
+  <text x="1303" y="50" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#fff">Crear cuenta</text>
+  <rect x="0" y="88" width="1440" height="548" fill="#edf5ed"/>
+  <circle cx="1215" cy="190" r="190" fill="#dbeedc"/>
+  <circle cx="1274" cy="478" r="125" fill="#f7e5cd"/>
+  <rect x="114" y="186" width="290" height="38" rx="19" fill="#fff" stroke="#d7e8d8"/>
+  <circle cx="137" cy="205" r="6" fill="#48a46a"/>
+  <text x="153" y="211" font-family="Arial,sans-serif" font-size="14" font-weight="600" fill="#39724f">Planificación inteligente de comidas</text>
+  <text x="112" y="297" font-family="Arial,sans-serif" font-size="55" font-weight="700" fill="#173c2c">Tu plan de comidas.</text>
+  <text x="112" y="360" font-family="Arial,sans-serif" font-size="55" font-weight="700" fill="#2c8a58">Tu cuerpo. Tu control.</text>
+  <text x="114" y="413" font-family="Arial,sans-serif" font-size="19" fill="#607268">Calcula macros, organiza tu semana y crea listas</text>
+  <text x="114" y="443" font-family="Arial,sans-serif" font-size="19" fill="#607268">de compra a partir de tus objetivos nutricionales.</text>
+  <rect x="114" y="482" width="183" height="55" rx="14" fill="#27784d"/>
+  <text x="141" y="517" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#fff">Comenzar gratis  →</text>
+  <rect x="310" y="482" width="170" height="55" rx="14" fill="#fff" stroke="#cddbcf"/>
+  <text x="348" y="517" font-family="Arial,sans-serif" font-size="16" font-weight="600" fill="#315744">Ver cómo funciona</text>
+  <text x="115" y="578" font-family="Arial,sans-serif" font-size="14" fill="#6d7f74">✓ Sin costo   ·   ✓ Sin anuncios   ·   ✓ A tu ritmo</text>
+  <rect x="758" y="172" width="500" height="385" rx="24" fill="#fff" stroke="#e0e9e1" stroke-width="2"/>
+  <text x="795" y="216" font-family="Arial,sans-serif" font-size="14" fill="#7a8a80">VISTA PREVIA · PLAN DEL DÍA</text>
+  <text x="795" y="251" font-family="Arial,sans-serif" font-size="23" font-weight="700" fill="#1e3d2e">Lunes · Definición</text>
+  <rect x="1102" y="197" width="116" height="34" rx="17" fill="#e5f4e9"/>
+  <text x="1121" y="219" font-family="Arial,sans-serif" font-size="13" font-weight="600" fill="#27784d">En curso</text>
+  <text x="795" y="294" font-family="Arial,sans-serif" font-size="14" font-weight="600" fill="#3c5447">Proteína</text>
+  <text x="1158" y="294" font-family="Arial,sans-serif" font-size="14" fill="#53665a">144 / 200 g</text>
+  <rect x="795" y="307" width="423" height="10" rx="5" fill="#edf1ee"/>
+  <rect x="795" y="307" width="304" height="10" rx="5" fill="#46a86a"/>
+  <text x="795" y="348" font-family="Arial,sans-serif" font-size="14" font-weight="600" fill="#3c5447">Carbohidratos</text>
+  <text x="1158" y="348" font-family="Arial,sans-serif" font-size="14" fill="#53665a">174 / 300 g</text>
+  <rect x="795" y="361" width="423" height="10" rx="5" fill="#edf1ee"/>
+  <rect x="795" y="361" width="245" height="10" rx="5" fill="#e9a94c"/>
+  <text x="795" y="402" font-family="Arial,sans-serif" font-size="14" font-weight="600" fill="#3c5447">Grasas</text>
+  <text x="1158" y="402" font-family="Arial,sans-serif" font-size="14" fill="#53665a">31 / 70 g</text>
+  <rect x="795" y="415" width="423" height="10" rx="5" fill="#edf1ee"/>
+  <rect x="795" y="415" width="187" height="10" rx="5" fill="#db8164"/>
+  <circle cx="845" cy="494" r="39" fill="none" stroke="#e4eee6" stroke-width="9"/>
+  <circle cx="845" cy="494" r="39" fill="none" stroke="#46a86a" stroke-width="9" stroke-dasharray="160 245" transform="rotate(-90 845 494)"/>
+  <text x="819" y="500" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#1e3d2e">1,512</text>
+  <text x="901" y="488" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#1e3d2e">2,200 kcal</text>
+  <text x="901" y="515" font-family="Arial,sans-serif" font-size="14" fill="#718178">Meta diaria estimada</text>
+  <rect x="100" y="682" width="1240" height="148" rx="24" fill="#fff" stroke="#e2e9e2"/>
+  <text x="720" y="724" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="2" fill="#538465">PLANIFICA CON INTENCIÓN</text>
+  <text x="720" y="764" text-anchor="middle" font-family="Arial,sans-serif" font-size="28" font-weight="700" fill="#1e3d2e">Una semana más simple empieza aquí</text>
+  <text x="720" y="798" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#718178">Calculadora TDEE  ·  Planes personalizables  ·  Lista de compras</text>
+</svg>

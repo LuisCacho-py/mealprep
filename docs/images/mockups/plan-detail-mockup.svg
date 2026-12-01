@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900" role="img" aria-labelledby="title desc">
+  <title id="title">Mockup del detalle de un plan de comidas</title>
+  <desc id="desc">Wireframe de detalle con resumen nutricional, ingredientes y adjuntos.</desc>
+  <rect width="1440" height="900" fill="#f4f6f3"/>
+  <rect x="0" y="0" width="1440" height="76" fill="#fff" stroke="#e4e9e4"/>
+  <circle cx="46" cy="38" r="19" fill="#e1f1e5"/>
+  <path d="M38 42c0-11 7-18 17-18-1 11-6 18-17 18Zm2 0c5-6 10-10 16-13" fill="none" stroke="#23734c" stroke-width="2.2" stroke-linecap="round"/>
+  <text x="78" y="46" font-family="Arial,sans-serif" font-size="23" font-weight="700" fill="#173c2c">Deficcitto</text>
+  <rect x="108" y="112" width="205" height="42" rx="11" fill="#fff" stroke="#dfe6df"/>
+  <text x="134" y="139" font-family="Arial,sans-serif" font-size="14" font-weight="600" fill="#4d6655">← Volver al Dashboard</text>
+  <text x="108" y="198" font-family="Arial,sans-serif" font-size="13" fill="#859188">Dashboard   /   Mis planes   /   Desayuno proteico</text>
+  <rect x="108" y="223" width="1224" height="180" rx="20" fill="#fff" stroke="#e1e8e1"/>
+  <rect x="108" y="223" width="15" height="180" rx="7" fill="#4b9b66"/>
+  <rect x="153" y="254" width="119" height="31" rx="15" fill="#eaf4eb"/>
+  <text x="172" y="275" font-family="Arial,sans-serif" font-size="12" font-weight="700" fill="#388153">MANTENIMIENTO</text>
+  <text x="153" y="326" font-family="Arial,sans-serif" font-size="31" font-weight="700" fill="#173c2c">Desayuno proteico</text>
+  <text x="153" y="359" font-family="Arial,sans-serif" font-size="14" fill="#77867c">Avena con yogur y plátano para empezar el día con energía.</text>
+  <text x="153" y="384" font-family="Arial,sans-serif" font-size="12" fill="#8b978f">Creado el 12 de noviembre de 2026</text>
+  <rect x="1049" y="261" width="118" height="43" rx="11" fill="#fff" stroke="#d9e3da"/>
+  <text x="1071" y="288" font-family="Arial,sans-serif" font-size="13" font-weight="600" fill="#49614f">Editar plan</text>
+  <rect x="1180" y="261" width="112" height="43" rx="11" fill="#eaf4eb"/>
+  <text x="1201" y="288" font-family="Arial,sans-serif" font-size="13" font-weight="600" fill="#31804f">♡ Favorito</text>
+  <rect x="108" y="431" width="765" height="380" rx="19" fill="#fff" stroke="#e1e8e1"/>
+  <text x="143" y="474" font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#234533">Ingredientes</text>
+  <text x="143" y="502" font-family="Arial,sans-serif" font-size="13" fill="#829087">Porciones y cantidades del plan</text>
+  <path d="M143 529h695" stroke="#e7ece7"/>
+  <circle cx="166" cy="569" r="17" fill="#e9f4e9"/>
+  <text x="196" y="574" font-family="Arial,sans-serif" font-size="15" font-weight="600" fill="#3b5344">Avena</text>
+  <text x="742" y="574" font-family="Arial,sans-serif" font-size="14" fill="#68796d">60 g</text>
+  <path d="M143 600h695" stroke="#edf0ed"/>
+  <circle cx="166" cy="638" r="17" fill="#f7ebdc"/>
+  <text x="196" y="643" font-family="Arial,sans-serif" font-size="15" font-weight="600" fill="#3b5344">Yogur natural</text>
+  <text x="742" y="643" font-family="Arial,sans-serif" font-size="14" fill="#68796d">150 g</text>
+  <path d="M143 670h695" stroke="#edf0ed"/>
+  <circle cx="166" cy="708" r="17" fill="#f4ebd8"/>
+  <text x="196" y="713" font-family="Arial,sans-serif" font-size="15" font-weight="600" fill="#3b5344">Plátano</text>
+  <text x="742" y="713" font-family="Arial,sans-serif" font-size="14" fill="#68796d">100 g</text>
+  <rect x="900" y="431" width="432" height="178" rx="19" fill="#fff" stroke="#e1e8e1"/>
+  <text x="932" y="474" font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#234533">Objetivos del plan</text>
+  <rect x="932" y="496" width="174" height="78" rx="12" fill="#f3f8f3"/>
+  <text x="950" y="527" font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#31804f">411 kcal</text>
+  <text x="950" y="552" font-family="Arial,sans-serif" font-size="12" fill="#77867c">Energía</text>
+  <rect x="1118" y="496" width="181" height="78" rx="12" fill="#f3f8f3"/>
+  <text x="1136" y="527" font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#31804f">26 g</text>
+  <text x="1136" y="552" font-family="Arial,sans-serif" font-size="12" fill="#77867c">Proteína</text>
+  <rect x="900" y="637" width="432" height="174" rx="19" fill="#fff" stroke="#e1e8e1"/>
+  <text x="932" y="679" font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#234533">Archivos adjuntos</text>
+  <text x="932" y="705" font-family="Arial,sans-serif" font-size="13" fill="#829087">Recetas o imágenes asociadas al plan</text>
+  <rect x="932" y="727" width="368" height="56" rx="12" fill="#f8faf7" stroke="#dce5dc"/>
+  <circle cx="960" cy="755" r="15" fill="#e6f1e7"/>
+  <text x="952" y="760" font-family="Arial,sans-serif" font-size="11" font-weight="700" fill="#418357">PDF</text>
+  <text x="987" y="751" font-family="Arial,sans-serif" font-size="13" font-weight="600" fill="#405747">Receta-desayuno.pdf</text>
+  <text x="987" y="770" font-family="Arial,sans-serif" font-size="11" fill="#87938a">Descargar adjunto</text>
+</svg>
