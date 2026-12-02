@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900" role="img" aria-labelledby="title desc">
+  <title id="title">Mockup de administración de usuarios</title>
+  <desc id="desc">Wireframe de la vista administrativa con métricas y una tabla de usuarios y roles.</desc>
+  <rect width="1440" height="900" fill="#f4f6f3"/>
+  <rect x="0" y="0" width="1440" height="76" fill="#fff" stroke="#e4e9e4"/>
+  <circle cx="46" cy="38" r="19" fill="#e1f1e5"/>
+  <path d="M38 42c0-11 7-18 17-18-1 11-6 18-17 18Zm2 0c5-6 10-10 16-13" fill="none" stroke="#23734c" stroke-width="2.2" stroke-linecap="round"/>
+  <text x="78" y="46" font-family="Arial,sans-serif" font-size="23" font-weight="700" fill="#173c2c">Deficcitto</text>
+  <rect x="107" y="111" width="206" height="41" rx="11" fill="#fff" stroke="#dfe6df"/>
+  <text x="133" y="137" font-family="Arial,sans-serif" font-size="13" font-weight="600" fill="#536b59">← Volver al Dashboard</text>
+  <circle cx="145" cy="205" r="28" fill="#e5f1e6"/>
+  <circle cx="139" cy="200" r="7" fill="none" stroke="#3b8054" stroke-width="2"/>
+  <path d="M126 219c1-8 6-12 13-12s12 4 13 12m3-18a7 7 0 0 1 0 13m1 4c5 1 8 4 9 9" fill="none" stroke="#3b8054" stroke-width="2" stroke-linecap="round"/>
+  <text x="190" y="199" font-family="Arial,sans-serif" font-size="28" font-weight="700" fill="#173c2c">Gestión de Usuarios</text>
+  <text x="190" y="229" font-family="Arial,sans-serif" font-size="14" fill="#78867d">Visualiza y supervisa usuarios y roles registrados en la plataforma.</text>
+  <rect x="1200" y="184" width="118" height="42" rx="11" fill="#fff" stroke="#dce5dc"/>
+  <text x="1233" y="210" font-family="Arial,sans-serif" font-size="13" font-weight="600" fill="#526b58">↻ Actualizar</text>
+  <rect x="108" y="275" width="375" height="117" rx="17" fill="#fff" stroke="#e1e8e1"/>
+  <circle cx="151" cy="333" r="24" fill="#e9f3ea"/>
+  <text x="144" y="339" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#398153">#</text>
+  <text x="193" y="328" font-family="Arial,sans-serif" font-size="26" font-weight="700" fill="#234533">24</text>
+  <text x="193" y="354" font-family="Arial,sans-serif" font-size="13" fill="#7c8980">Usuarios totales</text>
+  <rect x="500" y="275" width="375" height="117" rx="17" fill="#fff" stroke="#e1e8e1"/>
+  <circle cx="543" cy="333" r="24" fill="#f7efdf"/>
+  <path d="M543 317l14 5v10c0 10-14 17-14 17s-14-7-14-17v-10z" fill="none" stroke="#b37c31" stroke-width="2"/>
+  <text x="585" y="328" font-family="Arial,sans-serif" font-size="26" font-weight="700" fill="#234533">3</text>
+  <text x="585" y="354" font-family="Arial,sans-serif" font-size="13" fill="#7c8980">Administradores</text>
+  <rect x="892" y="275" width="426" height="117" rx="17" fill="#fff" stroke="#e1e8e1"/>
+  <circle cx="935" cy="333" r="24" fill="#eee9f4"/>
+  <circle cx="935" cy="325" r="7" fill="none" stroke="#705c89" stroke-width="2"/>
+  <path d="M922 349c1-8 6-12 13-12s12 4 13 12" fill="none" stroke="#705c89" stroke-width="2"/>
+  <text x="977" y="328" font-family="Arial,sans-serif" font-size="26" font-weight="700" fill="#234533">21</text>
+  <text x="977" y="354" font-family="Arial,sans-serif" font-size="13" fill="#7c8980">Usuarios estándar</text>
+  <rect x="108" y="423" width="1210" height="391" rx="19" fill="#fff" stroke="#e1e8e1"/>
+  <text x="141" y="467" font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#234533">Usuarios registrados</text>
+  <text x="141" y="493" font-family="Arial,sans-serif" font-size="13" fill="#849087">Consulta el rol y la fecha de registro.</text>
+  <rect x="141" y="516" width="418" height="43" rx="10" fill="#fbfcfa" stroke="#dfe6df"/>
+  <circle cx="160" cy="536" r="6" fill="none" stroke="#7f8e83" stroke-width="1.8"/>
+  <path d="m164 540 5 5" stroke="#7f8e83" stroke-width="1.8" stroke-linecap="round"/>
+  <text x="181" y="541" font-family="Arial,sans-serif" font-size="13" fill="#97a29a">Buscar por nombre o correo</text>
+  <rect x="141" y="581" width="1144" height="44" rx="8" fill="#f6f8f5"/>
+  <text x="164" y="609" font-family="Arial,sans-serif" font-size="12" font-weight="700" fill="#718076">USUARIO</text>
+  <text x="616" y="609" font-family="Arial,sans-serif" font-size="12" font-weight="700" fill="#718076">CORREO ELECTRÓNICO</text>
+  <text x="1003" y="609" font-family="Arial,sans-serif" font-size="12" font-weight="700" fill="#718076">ROL</text>
+  <text x="1131" y="609" font-family="Arial,sans-serif" font-size="12" font-weight="700" fill="#718076">REGISTRO</text>
+  <path d="M141 625h1144M141 686h1144M141 747h1144" stroke="#edf0ed"/>
+  <circle cx="175" cy="655" r="17" fill="#eaf3eb"/>
+  <text x="164" y="660" font-family="Arial,sans-serif" font-size="10" font-weight="700" fill="#477455">CF</text>
+  <text x="206" y="651" font-family="Arial,sans-serif" font-size="13" font-weight="600" fill="#3d5545">Carlos Fitness</text>
+  <text x="206" y="670" font-family="Arial,sans-serif" font-size="11" fill="#89958c">usr-002</text>
+  <text x="616" y="660" font-family="Arial,sans-serif" font-size="13" fill="#607166">carlos@deficcitto.com</text>
+  <rect x="993" y="641" width="78" height="27" rx="13" fill="#e9f4ea"/>
+  <text x="1011" y="659" font-family="Arial,sans-serif" font-size="11" font-weight="700" fill="#34794d">Usuario</text>
+  <text x="1131" y="660" font-family="Arial,sans-serif" font-size="12" fill="#718076">15 oct 2026</text>
+  <circle cx="175" cy="716" r="17" fill="#f6eddf"/>
+  <text x="164" y="721" font-family="Arial,sans-serif" font-size="10" font-weight="700" fill="#98713d">AD</text>
+  <text x="206" y="712" font-family="Arial,sans-serif" font-size="13" font-weight="600" fill="#3d5545">Admin Demo</text>
+  <text x="206" y="731" font-family="Arial,sans-serif" font-size="11" fill="#89958c">usr-001</text>
+  <text x="616" y="721" font-family="Arial,sans-serif" font-size="13" fill="#607166">admin@deficcitto.com</text>
+  <rect x="993" y="702" width="86" height="27" rx="13" fill="#f8f0df"/>
+  <text x="1007" y="720" font-family="Arial,sans-serif" font-size="11" font-weight="700" fill="#9a7138">Admin</text>
+  <text x="1131" y="721" font-family="Arial,sans-serif" font-size="12" fill="#718076">15 oct 2026</text>
+  <text x="141" y="785" font-family="Arial,sans-serif" font-size="12" fill="#869289">Mostrando usuarios disponibles para revisión administrativa</text>
+</svg>

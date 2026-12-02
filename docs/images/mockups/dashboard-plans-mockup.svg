@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900" role="img" aria-labelledby="title desc">
+  <title id="title">Mockup del dashboard y lista de planes</title>
+  <desc id="desc">Wireframe del área privada con navegación, resumen, búsqueda y tarjetas de planes.</desc>
+  <rect width="1440" height="900" fill="#f4f6f3"/>
+  <rect x="0" y="0" width="1440" height="76" fill="#fff" stroke="#e4e9e4"/>
+  <circle cx="45" cy="38" r="19" fill="#e1f1e5"/>
+  <path d="M37 42c0-11 7-18 17-18-1 11-6 18-17 18Zm2 0c5-6 10-10 16-13" fill="none" stroke="#23734c" stroke-width="2.2" stroke-linecap="round"/>
+  <text x="77" y="46" font-family="Arial,sans-serif" font-size="23" font-weight="700" fill="#173c2c">Deficcitto</text>
+  <text x="1092" y="44" font-family="Arial,sans-serif" font-size="13" fill="#77867c">Conectado</text>
+  <circle cx="1080" cy="39" r="5" fill="#45a66a"/>
+  <circle cx="1221" cy="38" r="19" fill="#e8f1e8"/>
+  <text x="1211" y="43" font-family="Arial,sans-serif" font-size="12" font-weight="700" fill="#42694e">CF</text>
+  <text x="1250" y="36" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#314a39">Carlos</text>
+  <text x="1250" y="54" font-family="Arial,sans-serif" font-size="11" fill="#839087">Usuario</text>
+  <rect x="1350" y="20" width="66" height="36" rx="10" fill="#fff" stroke="#dce5dc"/>
+  <text x="1363" y="43" font-family="Arial,sans-serif" font-size="12" fill="#586c5d">Salir</text>
+  <text x="108" y="143" font-family="Arial,sans-serif" font-size="31" font-weight="700" fill="#173c2c">¡Hola, Carlos!</text>
+  <text x="108" y="174" font-family="Arial,sans-serif" font-size="15" fill="#77867c">Tu semana, organizada a tu ritmo.</text>
+  <rect x="108" y="207" width="1210" height="62" rx="15" fill="#fff" stroke="#e1e8e1"/>
+  <rect x="124" y="218" width="120" height="40" rx="10" fill="#e9f4ea"/>
+  <text x="156" y="244" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#28794b">Resumen</text>
+  <text x="284" y="244" font-family="Arial,sans-serif" font-size="14" fill="#64766a">Crear plan</text>
+  <text x="414" y="244" font-family="Arial,sans-serif" font-size="14" fill="#64766a">Mis planes</text>
+  <text x="542" y="244" font-family="Arial,sans-serif" font-size="14" fill="#64766a">Lista de compras</text>
+  <rect x="108" y="292" width="1210" height="135" rx="17" fill="#fff" stroke="#e1e8e1"/>
+  <text x="135" y="331" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#254735">Tu resumen</text>
+  <rect x="134" y="347" width="258" height="58" rx="12" fill="#f4f8f3"/>
+  <text x="152" y="371" font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#2b774c">12</text>
+  <text x="152" y="392" font-family="Arial,sans-serif" font-size="12" fill="#75847a">Planes creados</text>
+  <rect x="408" y="347" width="258" height="58" rx="12" fill="#f4f8f3"/>
+  <text x="426" y="371" font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#c47d2f">4</text>
+  <text x="426" y="392" font-family="Arial,sans-serif" font-size="12" fill="#75847a">Listas generadas</text>
+  <rect x="682" y="347" width="258" height="58" rx="12" fill="#f4f8f3"/>
+  <text x="700" y="371" font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#2b774c">2,200 kcal</text>
+  <text x="700" y="392" font-family="Arial,sans-serif" font-size="12" fill="#75847a">TDEE estimado</text>
+  <text x="108" y="484" font-family="Arial,sans-serif" font-size="25" font-weight="700" fill="#173c2c">Mis planes</text>
+  <text x="108" y="511" font-family="Arial,sans-serif" font-size="14" fill="#78867d">Encuentra un plan o explora tus comidas guardadas.</text>
+  <rect x="108" y="536" width="846" height="48" rx="11" fill="#fff" stroke="#dce5dc"/>
+  <circle cx="133" cy="560" r="7" fill="none" stroke="#7b8b80" stroke-width="2"/>
+  <path d="m138 565 6 6" stroke="#7b8b80" stroke-width="2" stroke-linecap="round"/>
+  <text x="158" y="565" font-family="Arial,sans-serif" font-size="14" fill="#98a39b">Buscar por nombre o ingrediente</text>
+  <rect x="1160" y="536" width="158" height="48" rx="11" fill="#27784d"/>
+  <text x="1190" y="565" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#fff">+ Crear plan</text>
+  <rect x="108" y="607" width="386" height="207" rx="16" fill="#fff" stroke="#e0e7e0"/>
+  <rect x="108" y="607" width="386" height="74" rx="16" fill="#eaf4e9"/>
+  <circle cx="146" cy="644" r="19" fill="#d2e8d4"/>
+  <text x="178" y="641" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#244c35">Desayuno proteico</text>
+  <text x="178" y="662" font-family="Arial,sans-serif" font-size="12" fill="#728177">Favorito · Mantenimiento</text>
+  <text x="132" y="716" font-family="Arial,sans-serif" font-size="13" fill="#66776b">Avena, yogur y plátano para comenzar</text>
+  <text x="132" y="738" font-family="Arial,sans-serif" font-size="13" fill="#66776b">el día con energía.</text>
+  <text x="132" y="781" font-family="Arial,sans-serif" font-size="12" font-weight="600" fill="#367c51">411 kcal</text>
+  <text x="224" y="781" font-family="Arial,sans-serif" font-size="12" fill="#748279">26 g proteína</text>
+  <rect x="514" y="607" width="386" height="207" rx="16" fill="#fff" stroke="#e0e7e0"/>
+  <rect x="514" y="607" width="386" height="74" rx="16" fill="#f8eddc"/>
+  <circle cx="552" cy="644" r="19" fill="#f2dfbd"/>
+  <text x="584" y="641" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#624b2d">Bowl de quinoa</text>
+  <text x="584" y="662" font-family="Arial,sans-serif" font-size="12" fill="#87765c">Comida · Déficit</text>
+  <text x="538" y="716" font-family="Arial,sans-serif" font-size="13" fill="#66776b">Quinoa, verduras y pollo a la plancha.</text>
+  <text x="538" y="781" font-family="Arial,sans-serif" font-size="12" font-weight="600" fill="#367c51">520 kcal</text>
+  <text x="630" y="781" font-family="Arial,sans-serif" font-size="12" fill="#748279">38 g proteína</text>
+  <rect x="920" y="607" width="398" height="207" rx="16" fill="#fff" stroke="#e0e7e0"/>
+  <rect x="920" y="607" width="398" height="74" rx="16" fill="#f0ebf6"/>
+  <circle cx="958" cy="644" r="19" fill="#e2d7ee"/>
+  <text x="990" y="641" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#4c3b64">Cena ligera</text>
+  <text x="990" y="662" font-family="Arial,sans-serif" font-size="12" fill="#796b89">Cena · Mantenimiento</text>
+  <text x="944" y="716" font-family="Arial,sans-serif" font-size="13" fill="#66776b">Una opción equilibrada para cerrar el día.</text>
+  <text x="944" y="781" font-family="Arial,sans-serif" font-size="12" font-weight="600" fill="#367c51">390 kcal</text>
+  <text x="1036" y="781" font-family="Arial,sans-serif" font-size="12" fill="#748279">22 g proteína</text>
+</svg>

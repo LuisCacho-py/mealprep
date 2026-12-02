@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900" role="img" aria-labelledby="title desc">
+  <title id="title">Mockup de inicio de sesión y registro</title>
+  <desc id="desc">Wireframe de acceso dividido entre una presentación de la aplicación y un formulario de autenticación.</desc>
+  <rect width="1440" height="900" fill="#f4f7f2"/>
+  <rect x="0" y="0" width="690" height="900" fill="#eaf3e9"/>
+  <circle cx="558" cy="140" r="152" fill="#d8ead8"/>
+  <circle cx="104" cy="800" r="215" fill="#f4e7d2"/>
+  <circle cx="76" cy="64" r="21" fill="#d7eadb"/>
+  <path d="M67 68c0-12 8-20 19-20-1 12-7 20-19 20Zm2 0c6-7 11-11 18-14" fill="none" stroke="#23734c" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="108" y="72" font-family="Arial,sans-serif" font-size="25" font-weight="700" fill="#173c2c">Deficcitto</text>
+  <text x="92" y="270" font-family="Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="2" fill="#4a8a60">TU BIENESTAR, A TU MANERA</text>
+  <text x="92" y="334" font-family="Arial,sans-serif" font-size="42" font-weight="700" fill="#173c2c">Construye hábitos</text>
+  <text x="92" y="384" font-family="Arial,sans-serif" font-size="42" font-weight="700" fill="#2c8a58">que sí se adaptan</text>
+  <text x="92" y="434" font-family="Arial,sans-serif" font-size="42" font-weight="700" fill="#173c2c">a tu vida.</text>
+  <text x="94" y="488" font-family="Arial,sans-serif" font-size="17" fill="#61746a">Organiza comidas, revisa tus objetivos y deja</text>
+  <text x="94" y="516" font-family="Arial,sans-serif" font-size="17" fill="#61746a">que la lista de compras se arme contigo.</text>
+  <rect x="91" y="574" width="488" height="163" rx="22" fill="#fff" stroke="#dae6db"/>
+  <text x="122" y="615" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#557460">TU ESPACIO DE PLANIFICACIÓN</text>
+  <circle cx="139" cy="671" r="18" fill="#e8f4e9"/>
+  <path d="M131 671h16m-8-8v16" stroke="#338253" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="174" y="667" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#294a36">Metas claras, semana organizada</text>
+  <text x="174" y="692" font-family="Arial,sans-serif" font-size="14" fill="#78877d">Accede a tus planes desde tu cuenta.</text>
+  <rect x="770" y="108" width="555" height="683" rx="28" fill="#fff" stroke="#e2e9e2" stroke-width="2"/>
+  <text x="827" y="168" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="1.5" fill="#518363">TU CUENTA DEFICCITTO</text>
+  <text x="827" y="211" font-family="Arial,sans-serif" font-size="29" font-weight="700" fill="#173c2c">Bienvenido de vuelta</text>
+  <text x="827" y="242" font-family="Arial,sans-serif" font-size="15" fill="#738178">Inicia sesión para continuar con tus planes.</text>
+  <text x="827" y="294" font-family="Arial,sans-serif" font-size="14" font-weight="600" fill="#385544">Correo electrónico</text>
+  <rect x="827" y="307" width="440" height="52" rx="11" fill="#fbfcfa" stroke="#d9e2da"/>
+  <text x="846" y="339" font-family="Arial,sans-serif" font-size="15" fill="#93a097">nombre@correo.com</text>
+  <text x="827" y="397" font-family="Arial,sans-serif" font-size="14" font-weight="600" fill="#385544">Contraseña</text>
+  <rect x="827" y="410" width="440" height="52" rx="11" fill="#fbfcfa" stroke="#d9e2da"/>
+  <text x="846" y="442" font-family="Arial,sans-serif" font-size="18" letter-spacing="3" fill="#93a097">••••••••••</text>
+  <text x="827" y="492" font-family="Arial,sans-serif" font-size="13" fill="#718178">Los mensajes de validación aparecerán junto al campo.</text>
+  <rect x="827" y="526" width="440" height="54" rx="12" fill="#27784d"/>
+  <text x="1047" y="560" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#fff">Iniciar sesión</text>
+  <path d="M827 616h440" stroke="#e6ebe6"/>
+  <text x="1047" y="648" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#829087">¿Aún no tienes cuenta?</text>
+  <text x="1047" y="678" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#2d8251">Crear una cuenta</text>
+  <text x="1047" y="742" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#9aa59d">Al registrarte aceptas los términos del servicio.</text>
+</svg>
