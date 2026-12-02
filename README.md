@@ -218,6 +218,7 @@ mealprep/
 │   ├── realtime.cjs
 │   └── server.cjs
 ├── docs/
+│   ├── e2e-test-report.md
 │   ├── images/
 │   │   ├── mockups/
 │   │   │   ├── admin-users-mockup.svg
@@ -225,6 +226,16 @@ mealprep/
 │   │   │   ├── landing-mockup.svg
 │   │   │   ├── login-register-mockup.svg
 │   │   │   └── plan-detail-mockup.svg
+│   │   └── screenshots/
+│   │       ├── 01-landing.png
+│   │       ├── 02-login.png
+│   │       ├── 03-registro.png
+│   │       ├── 04-dashboard-resumen-tdee.png
+│   │       ├── 05-lista-de-planes.png
+│   │       ├── 06-crear-plan.png
+│   │       ├── 07-detalle-de-plan-con-adjuntos.png
+│   │       ├── 08-admin-usuarios.png
+│   │       └── README.md
 │   └── presentation-outline.md
 ├── scripts/
 │   ├── __init__.py
@@ -278,19 +289,36 @@ mealprep/
 │   └── styles.css
 ├── tests/
 │   ├── e2e/
-│   │   ├── features/smoke.feature
+│   │   ├── features/
+│   │   │   ├── authentication.feature
+│   │   │   ├── plans_management.feature
+│   │   │   ├── registration.feature
+│   │   │   ├── roles_and_permissions.feature
+│   │   │   └── smoke.feature
 │   │   ├── pages/
 │   │   │   ├── __init__.py
-│   │   │   └── base_page.py
+│   │   │   ├── base_page.py
+│   │   │   ├── dashboard_page.py
+│   │   │   ├── login_page.py
+│   │   │   ├── plan_detail_page.py
+│   │   │   └── register_page.py
 │   │   ├── steps/
 │   │   │   ├── __init__.py
+│   │   │   ├── auth_steps.py
+│   │   │   ├── plans_steps.py
+│   │   │   ├── roles_steps.py
 │   │   │   └── smoke_steps.py
 │   │   ├── __init__.py
 │   │   └── environment.py
 │   ├── integration/
 │   │   ├── __init__.py
 │   │   ├── conftest.py
-│   │   └── test_api_smoke.py
+│   │   ├── test_api_smoke.py
+│   │   ├── test_auth_integration.py
+│   │   ├── test_files_integration.py
+│   │   ├── test_plans_crud_integration.py
+│   │   ├── test_realtime_ws_integration.py
+│   │   └── ws_client.py
 │   ├── unit/
 │   │   ├── __init__.py
 │   │   └── test_check_coverage.py
@@ -315,24 +343,32 @@ mealprep/
 └── tsconfig.spec.json
 ```
 
-Los archivos de ejecución `api/db.json` y `api/uploads/` se generan localmente y
-están ignorados por Git. La carpeta prevista `docs/images/screenshots/` todavía
-no existe en este checkout; Emma añadirá allí las capturas reales como parte de
-las pruebas de integración/capturas.
+Los archivos de ejecución `api/db.json`, `api/uploads/` y `.env` se generan
+localmente y están ignorados por Git (al igual que `node_modules/` y `coverage/`).
 
 ## 8. Mockups e imágenes de las vistas
 
-Los SVG siguientes son wireframes de referencia y se muestran directamente en
-GitHub. Las capturas son imágenes reales de la aplicación; se publicarán en
-[docs/images/screenshots/](docs/images/screenshots/) cuando Emma las suba.
+Los SVG son wireframes de referencia y las capturas PNG corresponden a la
+aplicación corriendo en local (detalle de reproducción en
+[docs/images/screenshots/README.md](docs/images/screenshots/README.md)).
 
-| Vista | Mockup | Captura real |
+### Comparativa de mockups y vistas principales
+
+| Vista | Mockup (SVG) | Captura real (PNG) |
 |---|---|---|
-| Landing pública | ![Mockup de landing](docs/images/mockups/landing-mockup.svg) | Pendiente de Emma |
-| Inicio de sesión y registro | ![Mockup de autenticación](docs/images/mockups/login-register-mockup.svg) | Pendiente de Emma |
-| Dashboard y planes | ![Mockup de dashboard y planes](docs/images/mockups/dashboard-plans-mockup.svg) | Pendiente de Emma |
-| Detalle de plan | ![Mockup de detalle de plan](docs/images/mockups/plan-detail-mockup.svg) | Pendiente de Emma |
-| Gestión administrativa | ![Mockup de administración de usuarios](docs/images/mockups/admin-users-mockup.svg) | Pendiente de Emma |
+| Landing pública (`/`) | ![Mockup de landing](docs/images/mockups/landing-mockup.svg) | ![Captura de landing](docs/images/screenshots/01-landing.png) |
+| Inicio de sesión (`/auth/login`) | ![Mockup de autenticación](docs/images/mockups/login-register-mockup.svg) | ![Captura de login](docs/images/screenshots/02-login.png) |
+| Dashboard y lista de planes (`/dashboard`) | ![Mockup de dashboard y planes](docs/images/mockups/dashboard-plans-mockup.svg) | ![Captura de lista de planes](docs/images/screenshots/05-lista-de-planes.png) |
+| Detalle de plan y adjuntos (`/dashboard/planes/:id`) | ![Mockup de detalle de plan](docs/images/mockups/plan-detail-mockup.svg) | ![Captura de detalle de plan](docs/images/screenshots/07-detalle-de-plan-con-adjuntos.png) |
+| Gestión administrativa (`/admin/usuarios`) | ![Mockup de administración de usuarios](docs/images/mockups/admin-users-mockup.svg) | ![Captura de panel admin](docs/images/screenshots/08-admin-usuarios.png) |
+
+### Vistas adicionales capturadas
+
+| Vista | Captura real |
+|---|---|
+| Registro de cuenta (`/auth/register`) | ![Captura de registro](docs/images/screenshots/03-registro.png) |
+| Dashboard — Resumen y calculadora TDEE (`/dashboard`) | ![Captura de dashboard resumen](docs/images/screenshots/04-dashboard-resumen-tdee.png) |
+| Dashboard — Constructor de planes (`/dashboard`) | ![Captura de crear plan](docs/images/screenshots/06-crear-plan.png) |
 
 ## Referencia técnica: arquitectura y API
 
